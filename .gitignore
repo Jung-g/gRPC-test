@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+src/video_grpc_test/generated/*.py
+!src/video_grpc_test/generated/__init__.py
+received/
