@@ -1,3 +1,5 @@
+#CODEX로 개발된 코드입니다.
+
 # gRPC Webcam Streaming Test
 
 `uv` virtual environment based Python sample for testing real-time webcam transfer between client and server over gRPC.
