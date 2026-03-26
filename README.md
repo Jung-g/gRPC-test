@@ -20,6 +20,9 @@ uv sync
 uv run proto-gen
 uv run video-server --host 0.0.0.0 --port 50051
 uv run video-client --camera-index 0 --server localhost:50051 --fps 15 --width 640 --height 480
+
+# 360p 60fps 전송
+uv run video-client --camera-index 0 --server localhost:50051 --fps 60 --width 640 --height 360
 ```
 
 Stop the client with `Ctrl+C`, or use `--duration-sec` for a fixed-length run.
