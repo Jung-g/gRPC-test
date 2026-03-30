@@ -5,12 +5,14 @@ description = "Real-time video transfer test code over gRPC"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
+    "fastapi>=0.116.0",
     "grpcio>=1.73.0",
     "grpcio-tools>=1.73.0",
     "numpy>=2.2.0",
     "opencv-python>=4.11.0.86",
     "pillow>=11.0.0",
     "protobuf>=6.30.0",
+    "uvicorn>=0.35.0",
 ]
 
 [project.scripts]
